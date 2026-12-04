@@ -1,0 +1,21 @@
+{
+  "test_size": 0.2,
+  "random_state": 42,
+  "stratified": true,
+  "duplicate_policy": "Drop exact duplicate rows before splitting; keep first occurrence.",
+  "original_rows": 12330,
+  "cleaned_rows": 12205,
+  "duplicates_removed": 125,
+  "train_rows": 9764,
+  "test_rows": 2441,
+  "categorical_columns": [
+    "Month",
+    "OperatingSystems",
+    "Browser",
+    "Region",
+    "TrafficType",
+    "VisitorType"
+  ],
+  "encoding": "OneHotEncoder(handle_unknown='ignore'), fitted on training data only",
+  "target": "Revenue"
+}
