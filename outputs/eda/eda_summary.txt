@@ -1,0 +1,53 @@
+Shape: (12330, 18)
+
+Data types:
+Administrative               int64
+Administrative_Duration    float64
+Informational                int64
+Informational_Duration     float64
+ProductRelated               int64
+ProductRelated_Duration    float64
+BounceRates                float64
+ExitRates                  float64
+PageValues                 float64
+SpecialDay                 float64
+Month                          str
+OperatingSystems             int64
+Browser                      int64
+Region                       int64
+TrafficType                  int64
+VisitorType                    str
+Weekend                       bool
+Revenue                       bool
+
+Missing values:
+Administrative             0
+Administrative_Duration    0
+Informational              0
+Informational_Duration     0
+ProductRelated             0
+ProductRelated_Duration    0
+BounceRates                0
+ExitRates                  0
+PageValues                 0
+SpecialDay                 0
+Month                      0
+OperatingSystems           0
+Browser                    0
+Region                     0
+TrafficType                0
+VisitorType                0
+Weekend                    0
+Revenue                    0
+
+Exact duplicate rows: 125
+
+Target counts:
+Revenue
+False    10422
+True      1908
+
+Target proportions:
+Revenue
+False    0.845255
+True     0.154745
