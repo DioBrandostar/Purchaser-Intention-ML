@@ -1,0 +1,8 @@
+                 precision    recall  f1-score   support
+
+No purchase (0)     0.9283    0.9364    0.9323      2059
+   Purchase (1)     0.6401    0.6099    0.6247       382
+
+       accuracy                         0.8853      2441
+      macro avg     0.7842    0.7732    0.7785      2441
+   weighted avg     0.8832    0.8853    0.8842      2441
