@@ -1,0 +1,18 @@
+{
+  "accuracy": 0.88529291274068,
+  "precision_purchase": 0.6401098901098901,
+  "recall_purchase": 0.6099476439790575,
+  "f1_purchase": 0.6246648793565683,
+  "macro_f1": 0.7784833100844737,
+  "weighted_f1": 0.8841586514735346,
+  "cohen_kappa": 0.557013137683179,
+  "roc_auc": 0.8944310382969417,
+  "pr_auc_average_precision": 0.6404707868655313,
+  "test_positive_rate": 0.15649324047521507,
+  "confusion_matrix": {
+    "tn": 1928,
+    "fp": 131,
+    "fn": 149,
+    "tp": 233
+  }
+}
