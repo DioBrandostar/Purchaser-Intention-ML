@@ -1,0 +1,16 @@
+{
+  "selection": "Highest F1 on 5-fold out-of-fold training predictions",
+  "threshold": 0.5,
+  "training_oof_precision": 0.6417682926829268,
+  "training_oof_recall": 0.5517693315858454,
+  "training_oof_f1": 0.5933756166314306,
+  "test_metrics_at_selected_threshold": {
+    "accuracy": 0.88529291274068,
+    "precision": 0.6401098901098901,
+    "recall": 0.6099476439790575,
+    "f1": 0.6246648793565683,
+    "roc_auc": 0.8943776397326003,
+    "pr_auc": 0.6404584447260004,
+    "mcc": 0.5572391386697971
+  }
+}

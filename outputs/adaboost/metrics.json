@@ -6,8 +6,8 @@
   "macro_f1": 0.7784833100844737,
   "weighted_f1": 0.8841586514735346,
   "cohen_kappa": 0.557013137683179,
-  "roc_auc": 0.8944310382969417,
-  "pr_auc_average_precision": 0.6404707868655313,
+  "roc_auc": 0.8943776397326003,
+  "pr_auc_average_precision": 0.6404584447260004,
   "test_positive_rate": 0.15649324047521507,
   "confusion_matrix": {
     "tn": 1928,

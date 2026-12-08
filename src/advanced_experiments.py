@@ -26,6 +26,7 @@ from sklearn.model_selection import StratifiedKFold, cross_val_predict, cross_va
 from sklearn.preprocessing import StandardScaler
 from sklearn.pipeline import Pipeline
 from sklearn.tree import DecisionTreeClassifier
+from sklearn.base import clone
 
 RANDOM_STATE = 42
 OUTPUT_DIR = Path("outputs/advanced_experiments")
@@ -131,7 +132,7 @@ def run_experiments(prepared, output_dir=OUTPUT_DIR):
     for name, model in models.items():
         smote_model = ImbPipeline([
             ("smote", SMOTE(random_state=RANDOM_STATE, k_neighbors=5)),
-            ("model", model),
+            ("model", clone(model)),
         ])
         smote_model.fit(X_train, y_train)
         pred = smote_model.predict(X_test)
